@@ -120,6 +120,33 @@ CI (`.github/workflows/tests.yml`) runs the fast tier and the slow tier split in
 | `docs/eval.md`, `docs/rules.md`, `docs/baselines.md`, `docs/traffic.md` | the protocol, the race rules, the baselines, the traffic model |
 | `poster/` | the research poster build |
 
+## Final version
+
+- Branch `main`. The results were produced at tag `eval-v3` (`f53d545`); later commits add results,
+  docs and the poster only.
+- Poster: `poster/Group01_Poster.pdf`.
+
+## Team and contributions
+
+| Student | GitHub username | Specific contributions | Supporting evidence |
+| --- | --- | --- | --- |
+| Jason Lunder | `jlunder00` | The two simulators (lap-time model, tyre life, pit loss, safety cars and the safety-car queue, tyre sets, driver effects) and their calibration; the judge's accuracy scorecard; finding and removing the future-information leaks, with the tests that guard them; the rerun pipeline and the parallel agent stage; the final agent tools (ranked plans, race picture, free choice); the development and test-set runs; the poster build. | Simulators: [#90](https://github.com/f1-t/agentic-ai/pull/90), [#91](https://github.com/f1-t/agentic-ai/pull/91), [#95](https://github.com/f1-t/agentic-ai/pull/95), [#101](https://github.com/f1-t/agentic-ai/pull/101), [#105](https://github.com/f1-t/agentic-ai/pull/105), [#109](https://github.com/f1-t/agentic-ai/pull/109), [#135](https://github.com/f1-t/agentic-ai/pull/135), [#142](https://github.com/f1-t/agentic-ai/pull/142), [#143](https://github.com/f1-t/agentic-ai/pull/143), [#144](https://github.com/f1-t/agentic-ai/pull/144), [#145](https://github.com/f1-t/agentic-ai/pull/145), [#146](https://github.com/f1-t/agentic-ai/pull/146). Leak tests: [#87](https://github.com/f1-t/agentic-ai/pull/87), [#98](https://github.com/f1-t/agentic-ai/pull/98), [#102](https://github.com/f1-t/agentic-ai/pull/102). Scorecard and configuration: [#93](https://github.com/f1-t/agentic-ai/pull/93), [#110](https://github.com/f1-t/agentic-ai/pull/110), [#114](https://github.com/f1-t/agentic-ai/pull/114), [#138](https://github.com/f1-t/agentic-ai/pull/138). Pipeline: [#103](https://github.com/f1-t/agentic-ai/pull/103), [#115](https://github.com/f1-t/agentic-ai/pull/115), [#126](https://github.com/f1-t/agentic-ai/pull/126). Agent tools: [#100](https://github.com/f1-t/agentic-ai/pull/100), [#111](https://github.com/f1-t/agentic-ai/pull/111), [#130](https://github.com/f1-t/agentic-ai/pull/130), [#132](https://github.com/f1-t/agentic-ai/pull/132). Results: [#128](https://github.com/f1-t/agentic-ai/pull/128), [#129](https://github.com/f1-t/agentic-ai/pull/129), [#147](https://github.com/f1-t/agentic-ai/pull/147). Poster: [#113](https://github.com/f1-t/agentic-ai/pull/113), [#151](https://github.com/f1-t/agentic-ai/pull/151). [All merged PRs](https://github.com/f1-t/agentic-ai/pulls?q=is%3Apr+is%3Amerged+author%3Ajlunder00), [commits](https://github.com/f1-t/agentic-ai/commits/main?author=jlunder00). |
+| Rishabh Baral | `rishabhbaral-asu` | Brought the stakeholder baseline into the team repo; the agent's tool layer and the Voyager model backend; setup for the evaluation runs; the bird's-eye race demo; the first poster. | [#28](https://github.com/f1-t/agentic-ai/pull/28), [#31](https://github.com/f1-t/agentic-ai/pull/31), [#67](https://github.com/f1-t/agentic-ai/pull/67), [#70](https://github.com/f1-t/agentic-ai/pull/70). [All merged PRs](https://github.com/f1-t/agentic-ai/pulls?q=is%3Apr+is%3Amerged+author%3Arishabhbaral-asu), [commits](https://github.com/f1-t/agentic-ai/commits/main?author=rishabhbaral-asu). |
+| Sarah Maisha | `sarahmaisha` | Data: dataset sourcing; the FastF1 race snapshot builder with JSON export (safety-car, VSC and red-flag laps); the seeded 2018-2025 race set and the held-out split. | [#38](https://github.com/f1-t/agentic-ai/pull/38), [#62](https://github.com/f1-t/agentic-ai/pull/62). [All merged PRs](https://github.com/f1-t/agentic-ai/pulls?q=is%3Apr+is%3Amerged+author%3Asarahmaisha), [commits](https://github.com/f1-t/agentic-ai/commits/main?author=sarahmaisha). Dataset sourcing was done outside GitHub. |
+| Quan Nguyen | `QuaanNguyen` | The exhaustive look-ahead optimizer and the reference policies; the offline baseline command and its tests; the end-to-end evaluation runner. | [#15](https://github.com/f1-t/agentic-ai/pull/15), [#50](https://github.com/f1-t/agentic-ai/pull/50); [`docs/baselines.md`](docs/baselines.md). [All merged PRs](https://github.com/f1-t/agentic-ai/pulls?q=is%3Apr+is%3Amerged+author%3AQuaanNguyen), [commits](https://github.com/f1-t/agentic-ai/commits/main?author=QuaanNguyen). |
+| Manya Jain | `ManyaJainrkm` | The evaluation harness: scenario sets, time-lost scoring and result tables; paired comparison tables with confidence intervals; offline-test network guard and CI. | [#30](https://github.com/f1-t/agentic-ai/pull/30), [#36](https://github.com/f1-t/agentic-ai/pull/36), [#37](https://github.com/f1-t/agentic-ai/pull/37), [#42](https://github.com/f1-t/agentic-ai/pull/42), [#64](https://github.com/f1-t/agentic-ai/pull/64), [#65](https://github.com/f1-t/agentic-ai/pull/65). [All merged PRs](https://github.com/f1-t/agentic-ai/pulls?q=is%3Apr+is%3Amerged+author%3AManyaJainrkm), [commits](https://github.com/f1-t/agentic-ai/commits/main?author=ManyaJainrkm). |
+
+## External code, models and services
+
+- **Stakeholder baseline:** Manav Ananthakumar's `DoomDust7/f1-race-strategy-agent`, imported as
+  the starting point (see "Legacy baseline" below).
+- **Data:** [FastF1](https://github.com/theOehrly/Fast-F1) and the Formula 1 live-timing data it
+  serves, cached offline in `cache/`; F1DB circuit types, used for safety-car rates
+  (`src/sim/event_rates.py`); the tyre supplier's published pre-race notes
+  (`data/derived/`, sources listed in `data/derived/README.md`).
+- **Model and service:** `qwen3-30b-a3b`, served by ASU Research Computing's Voyager endpoint.
+- **Libraries:** see `requirements.txt` and `requirements-dev.txt`.
+
 ## Legacy baseline (the original stakeholder project)
 
 The original baseline asked Claude one question about the 2021 Spanish GP:
